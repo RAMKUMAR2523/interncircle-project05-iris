@@ -1,0 +1,36 @@
+INTERN CIRCLE PROJECT 05 — IRIS FLOWER CLASSIFICATION WEB APP
+
+Project aim
+Build and deploy an interactive Streamlit app that uses a trained machine-learning model to classify an Iris flower from four measurements.
+
+Dataset
+Scikit-learn's built-in Iris dataset: 150 samples, four numeric input features, and three classes (setosa, versicolor, virginica).
+
+Features
+1. Sepal length (cm)
+2. Sepal width (cm)
+3. Petal length (cm)
+4. Petal width (cm)
+
+Model
+A scikit-learn Pipeline containing StandardScaler and LogisticRegression (max_iter=1000). The pipeline is saved with joblib so the same preprocessing is applied in the web app.
+
+Training setup
+Train/test split: 80% training and 20% testing; random_state=42; stratified by target class.
+Training rows: 120
+Testing rows: 30
+Test accuracy in this build: 0.933
+
+Application
+The Streamlit app provides four measurement sliders and a Classify flower button. It displays the predicted species and the model's estimated probability for each class.
+
+Deployment
+Deploy app.py on Streamlit Community Cloud from a GitHub repository containing app.py, iris_model.joblib and requirements.txt.
+
+Submission items
+1. Deployed Streamlit application URL.
+2. GitHub repository URL.
+3. Screenshot of an actual prediction from the deployed app.
+
+Limitations
+The model is trained on a small, classic educational dataset. Predictions can be less reliable for flowers outside the dataset's measurement range or distribution. The displayed probability is a model estimate, not a guarantee.
